@@ -96,5 +96,3 @@ Most of my current work lives in private repositories:
 ## Talk to me
 
 I consult on robot, PLC, vision and IIoT systems. Reach me through [harshaloza.com](https://harshaloza.com/#contact) or [LinkedIn](https://www.linkedin.com/in/harshaloza/).
-
-<sub>Authored by me; drafted with Claude.</sub>
