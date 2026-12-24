@@ -1,3 +1,5 @@
+<img src="./banner.png" width="100%" alt="Finite-time Stability">
+
 # Harshal Oza
 
 **Control-systems engineer and deep-tech founder.** Nonlinear control, robotics, industrial automation and AI, taken from research to deployment.
