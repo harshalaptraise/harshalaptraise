@@ -13,7 +13,7 @@
 </p>
 <p align="center"><em>A real Beckhoff TwinCAT PLC driving two ABB IRB 360 deltas in simulation. The controller is real; only the plant is swapped.</em></p>
 
-I turn physical-engineering problems into working systems. My path runs from shop-floor motion control (B&R, Bechtel), through a University of Kent PhD on finite-time and sliding-mode control of impact systems, to founding robotics and AI ventures. Today I co-create AI-first applications at [Upsquare Technologies](https://upsquarecs.com/) and co-founded the Upsquare Research Lab.
+I turn physical-engineering problems into working systems. My path runs from shop-floor motion control (B&R, Bechtel), through a University of Kent PhD on finite-time and sliding-mode control of impact systems, to founding robotics and AI ventures. 
 
 The habit that ties it together: I apply control-theoretic rigour (provable, verifiable convergence) to machines, to the process of research, and now to directing AI coding agents on physical-engineering work.
 
