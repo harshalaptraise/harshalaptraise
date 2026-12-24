@@ -25,7 +25,7 @@ Two ABB IRB 360 delta robots run a continuous conveyor-tracking pick-and-place c
 
 - **One controller, swappable plant.** The same controller and TwinCAT program drive Isaac Sim (RTX), a GPU-free browser viewer, MuJoCo contact physics and Rapier (WASM) physics. `git diff` on the controller across backends is empty.
 - **Sampled-data honesty.** The simulator steps off the PLC's own clock; measured ADS round trip is about 2 ms with σ ≈ 0.25 ms.
-- **Runs on a laptop.** No GPU and no PLC needed for the browser viewer and the test suite.
+- **Runs on a laptop.** GPU is optional (only for Isaac Sim) and no PLC needed for the browser viewer and the test suite.
 - **A fixed constitution.** Seven first principles, each tied to an eval; every module cites them by number.
 
 Start here: [interactive digital-twin course](https://harshalaptraise.github.io/delta-hil/course/) · write-up: *First Principles in Motion* on the [blog](https://blog.harshaloza.com/blog/)
