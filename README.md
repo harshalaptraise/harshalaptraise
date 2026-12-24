@@ -44,10 +44,6 @@ It converged in about three rounds of first-principles correction. The settling 
 
 <br clear="right">
 
-### [InteractionBot](https://github.com/harshalaptraise/InteractionBot): voice-based drug interaction checker
-
-A voice interface for pharmacists and physicians, backed by a Neo4j knowledge graph and shipped as Docker images.
-
 ## How I work
 
 **The Calibration Protocol** is my pre-flight for any AI-assisted engineering task:
