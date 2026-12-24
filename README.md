@@ -38,7 +38,7 @@ A standalone Python reproduction of *Finite time tracking of a fully actuated bi
 
 - Seven-link planar biped with full Lagrangian dynamics.
 - Twisting second-order sliding-mode controller with a settling time tuned a priori.
-- Reference gait from an offline trajectory optimisation (Bézier joint angles, sthenic cost), with a hand-rolled augmented-Lagrangian solver when scipy is absent.
+- Reference gait from an offline trajectory optimisation (Bézier joint angles, sthenic cost), with an augmented-Lagrangian solver.
 
 It converged in about three rounds of first-principles correction. The settling time of the whole activity was an afternoon. Write-up: *The settling time of AI-assisted research*.
 
